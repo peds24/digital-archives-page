@@ -116,6 +116,70 @@
       ],
       "addedAt": "2026-10-04T04:55:46Z",
       "uri": "spotify:track:4UZlEcQmkAeh4mYokk8TNs"
+    },
+    {
+      "id": "2oDR7QWoLBk9VYMwsFbRGq",
+      "name": "Love Theme",
+      "artists": [
+        "Vangelis"
+      ],
+      "addedAt": "2026-10-30T22:49:59Z",
+      "uri": "spotify:track:2oDR7QWoLBk9VYMwsFbRGq"
+    },
+    {
+      "id": "47YEvXHvRjQqKcx7l79xvr",
+      "name": "I Think I'm Paranoid - 2018 Remaster",
+      "artists": [
+        "Garbage"
+      ],
+      "addedAt": "2026-11-01T18:25:49Z",
+      "uri": "spotify:track:47YEvXHvRjQqKcx7l79xvr"
+    },
+    {
+      "id": "7cN5M5xQgljTIDX65h9EF3",
+      "name": "Verano!",
+      "artists": [
+        "Ivana June"
+      ],
+      "addedAt": "2026-11-05T18:50:23Z",
+      "uri": "spotify:track:7cN5M5xQgljTIDX65h9EF3"
+    },
+    {
+      "id": "0YMnEMqd2xGK6FrMl481wX",
+      "name": "The Tokyo Taste",
+      "artists": [
+        "Sadistics"
+      ],
+      "addedAt": "2026-11-05T19:19:02Z",
+      "uri": "spotify:track:0YMnEMqd2xGK6FrMl481wX"
+    },
+    {
+      "id": "5KQPLoxBkpzJMYulVxTR5u",
+      "name": "Digital Sunset",
+      "artists": [
+        "L'Impératrice"
+      ],
+      "addedAt": "2026-11-05T19:30:13Z",
+      "uri": "spotify:track:5KQPLoxBkpzJMYulVxTR5u"
+    },
+    {
+      "id": "0BPWY79wNehGVARtwJawYV",
+      "name": "It Is What It Is",
+      "artists": [
+        "Blood Orange",
+        "Samantha Urbani"
+      ],
+      "addedAt": "2026-11-10T22:27:57Z",
+      "uri": "spotify:track:0BPWY79wNehGVARtwJawYV"
+    },
+    {
+      "id": "5gBMUQu2FVV1OYu92hbJjv",
+      "name": "Lonely in the Future",
+      "artists": [
+        "The Strokes"
+      ],
+      "addedAt": "2026-11-11T06:47:26Z",
+      "uri": "spotify:track:5gBMUQu2FVV1OYu92hbJjv"
     }
   ]
 }
