@@ -180,6 +180,42 @@
       ],
       "addedAt": "2026-11-11T06:47:26Z",
       "uri": "spotify:track:5gBMUQu2FVV1OYu92hbJjv"
+    },
+    {
+      "id": "2Yn2a8sgxEJqYTupKGySeM",
+      "name": "Best Friend",
+      "artists": [
+        "Satellite Lovers"
+      ],
+      "addedAt": "2026-11-12T20:47:57Z",
+      "uri": "spotify:track:2Yn2a8sgxEJqYTupKGySeM"
+    },
+    {
+      "id": "0u5RieYKhBsYeLBhJObX4z",
+      "name": "Altogether Alone",
+      "artists": [
+        "Hirth Martinez"
+      ],
+      "addedAt": "2026-11-12T21:10:16Z",
+      "uri": "spotify:track:0u5RieYKhBsYeLBhJObX4z"
+    },
+    {
+      "id": "0p5BF7Y32Q0CZYJ8aYh1jk",
+      "name": "Irene - Remastered 2006",
+      "artists": [
+        "Caetano Veloso"
+      ],
+      "addedAt": "2026-11-20T07:31:33Z",
+      "uri": "spotify:track:0p5BF7Y32Q0CZYJ8aYh1jk"
+    },
+    {
+      "id": "2MOhgA4dxEA0B3fqcMzrnU",
+      "name": "Bubble Gum",
+      "artists": [
+        "Mister Loco"
+      ],
+      "addedAt": "2026-11-20T07:33:49Z",
+      "uri": "spotify:track:2MOhgA4dxEA0B3fqcMzrnU"
     }
   ]
 }
