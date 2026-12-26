@@ -216,6 +216,51 @@
       ],
       "addedAt": "2026-11-20T07:33:49Z",
       "uri": "spotify:track:2MOhgA4dxEA0B3fqcMzrnU"
+    },
+    {
+      "id": "1tL5a9jowsWMtn3wkFYsG9",
+      "name": "Footsteps in the Dark, Pts. 1 & 2",
+      "artists": [
+        "The Isley Brothers"
+      ],
+      "addedAt": "2026-11-25T06:43:48Z",
+      "uri": "spotify:track:1tL5a9jowsWMtn3wkFYsG9"
+    },
+    {
+      "id": "2DPg74vcxFDe9dOzioTYMA",
+      "name": "How much I Love you,baby",
+      "artists": [
+        "Satellite Lovers"
+      ],
+      "addedAt": "2026-11-25T06:57:46Z",
+      "uri": "spotify:track:2DPg74vcxFDe9dOzioTYMA"
+    },
+    {
+      "id": "0oMTxTIHAt3hstaoObsmFs",
+      "name": "Raindrops Keep Fallin' On My Head",
+      "artists": [
+        "B.J. Thomas"
+      ],
+      "addedAt": "2026-12-16T22:34:31Z",
+      "uri": "spotify:track:0oMTxTIHAt3hstaoObsmFs"
+    },
+    {
+      "id": "2UKARCqDrhkYDoVR4FN5Wi",
+      "name": "Plug in Baby",
+      "artists": [
+        "Muse"
+      ],
+      "addedAt": "2026-12-17T04:49:48Z",
+      "uri": "spotify:track:2UKARCqDrhkYDoVR4FN5Wi"
+    },
+    {
+      "id": "6OKhBvddAlWxxFnjbpilhu",
+      "name": "La Muralla Verde",
+      "artists": [
+        "Los Enanitos Verdes"
+      ],
+      "addedAt": "2026-12-20T01:59:10Z",
+      "uri": "spotify:track:6OKhBvddAlWxxFnjbpilhu"
     }
   ]
 }
